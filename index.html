@@ -4,7 +4,42 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070b14">
 <title>ثبت‌نام رایگان | Quantum Trader</title>
-<style>
+/* Quantum Trader layout fix */
+.wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.hero {
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.formcard {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  margin: 30px auto;
+  position: relative;
+}
+
+@media (max-width: 760px) {
+  .wrap {
+    padding: 18px 14px 30px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .formcard {
+    width: 100%;
+    margin: 20px auto;
+    padding: 19px;
+  }
+}<style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{--bg:#060a12;--panel:#0b1424;--panel2:#101e32;--blue:#08a9ff;--cyan:#25e2ff;--muted:#9aabc2;--line:#24405e;--white:#f4f8ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 15%,#06234a 0,transparent 35%),radial-gradient(ellipse at 15% 70%,#071b36 0,transparent 30%),var(--bg);color:var(--white);font-family:"Vazirmatn",Tahoma,sans-serif;min-height:100vh}
