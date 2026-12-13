@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<title>ثبت‌نام رایگان | Quantum Trader</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#060a12;--panel:#0b1424;--panel2:#101e32;--blue:#08a9ff;--cyan:#25e2ff;--muted:#9aabc2;--line:#24405e;--white:#f4f8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 15%,#06234a 0,transparent 35%),radial-gradient(ellipse at 15% 70%,#071b36 0,transparent 30%),var(--bg);color:var(--white);font-family:"Vazirmatn",Tahoma,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(30,144,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(30,144,255,.14) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+.wrap{width:min(1080px,94%);margin:auto;padding:28px 0 42px;position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:32px}
+.brand{display:flex;align-items:center;gap:13px}.mark{width:54px;height:54px;border:1px solid #168bdb;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#102c4a,#07101d);box-shadow:0 0 28px #008cff55}
+.mark svg{width:42px;height:42px}.brandname{font-size:20px;letter-spacing:2px;font-weight:900;direction:ltr;text-align:left}.brandname span{color:var(--cyan)}.tag{font-size:10px;letter-spacing:2.4px;color:#8da7c5;direction:ltr}
+.pill{border:1px solid #176a9b;color:#7ddcff;border-radius:99px;padding:8px 14px;font-size:12px;background:#08203a}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;gap:26px;align-items:center;margin-bottom:26px}
+.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.5px}.hero h1{font-size:clamp(29px,4.2vw,48px);line-height:1.55;margin:10px 0 12px;font-weight:900}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 24px #00aaff55}
+.sub{color:#b4c3d8;line-height:2;font-size:15px;max-width:560px}
+.features{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.feature{font-size:12px;color:#c5d5e9;border:1px solid #1c3c5b;background:#0a1728;border-radius:10px;padding:8px 11px}
+.market{height:250px;position:relative;border:1px solid #16446d;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 50%,#063b6c 0,#071a31 47%,#07101c 100%);box-shadow:inset 0 0 55px #008cff22,0 15px 50px #0008}
+.market:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 34px,#1c609022 35px),repeating-linear-gradient(90deg,transparent 0 48px,#1c609022 49px)}
+.candles{position:absolute;inset:28px 18px;display:flex;align-items:end;justify-content:space-around;gap:8px;opacity:.9}
+.candle{width:12px;height:var(--h);background:linear-gradient(#23e4ff,#0787ff);border-radius:3px;box-shadow:0 0 14px #00bfff88;position:relative}.candle:before,.candle:after{content:"";position:absolute;left:5px;width:2px;background:#70eaff}.candle:before{height:18px;top:-18px}.candle:after{height:15px;bottom:-15px}
+.bull{position:absolute;inset:0;display:grid;place-items:center;color:#e5f7ff;text-shadow:0 0 24px #00baff;font-size:68px;font-weight:900;opacity:.9}.bull small{display:block;font-size:10px;letter-spacing:4px;color:#8beaff;text-align:center;margin-top:-8px}
+.formcard{border:1px solid #147cc1;border-radius:25px;padding:26px;background:linear-gradient(145deg,rgba(11,24,42,.97),rgba(5,12,23,.98));box-shadow:0 0 0 1px #0a6eaa33,0 0 40px #008cff22,inset 0 1px #72dfff22}
+.formhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.formhead h2{margin:0;font-size:21px}.free{color:#6be6ff;border:1px solid #176f9e;padding:6px 11px;border-radius:8px;font-size:11px}
+.section{font-size:13px;color:#7fdcff;font-weight:800;margin:20px 0 12px;display:flex;align-items:center;gap:9px}.section:after{content:"";height:1px;background:linear-gradient(90deg,#1d5b87,transparent);flex:1}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:12px;color:#c3d1e4}input,select{width:100%;border:1px solid #2a4968;background:#0c1a2c;color:#f2f7ff;border-radius:11px;padding:13px 14px;font:inherit;font-size:13px;outline:none;transition:.2s}input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #08a9ff1c}input::placeholder{color:#71849e}select{color:#c9d8e9}option{background:#0c1a2c}
+.note{font-size:11px;color:#8499b4;line-height:1.9;margin-top:5px}
+.submit{width:100%;margin-top:24px;border:0;border-radius:13px;padding:15px;color:white;font:inherit;font-size:16px;font-weight:900;background:linear-gradient(100deg,#006ce0,#00b9f4);box-shadow:0 8px 28px #007bdb55;cursor:pointer;transition:.2s}.submit:hover{filter:brightness(1.12);transform:translateY(-1px)}.submit:disabled{opacity:.55;cursor:wait}
+.privacy{display:flex;align-items:center;justify-content:center;gap:8px;color:#91a7bf;font-size:11px;margin-top:15px}.privacy b{color:#36dfaa}
+.status{display:none;margin-top:16px;padding:13px;border-radius:11px;font-size:13px;line-height:1.8}.status.ok{display:block;background:#0b302b;border:1px solid #16785f;color:#a8ffe1}.status.err{display:block;background:#32151b;border:1px solid #8e3545;color:#ffc1ca}
+.join{display:none;margin-top:14px;text-align:center}.join a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:#087f53;color:white;padding:12px 20px;border-radius:12px;font-weight:800}.bale-icon{width:24px;height:24px}
+.footer{display:flex;justify-content:space-between;gap:15px;align-items:center;border-top:1px solid #18334e;margin-top:25px;padding-top:18px;color:#7187a2;font-size:11px}.footer strong{color:#c5d8ed;letter-spacing:1.5px;direction:ltr}
+.hp{position:absolute!important;left:-9999px!important;opacity:0!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.market{height:170px}.top{margin-bottom:20px}.pill{font-size:10px}.formcard{padding:19px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.brandname{font-size:17px}.tag{font-size:8px}.footer{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="mark"><svg viewBox="0 0 64 64" fill="none" aria-label="QT"><path d="M32 7 8 18v18c0 12 10 19 24 24 14-5 24-12 24-24V18L32 7Z" stroke="#20d9ff" stroke-width="2.5"/><path d="M20 39V25h18v14H20Zm18-7 9-9m-7 0h7v7" stroke="#eafaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m31 35 7 7" stroke="#18bfff" stroke-width="3" stroke-linecap="round"/></svg></div><div><div class="brandname">QUANTUM <span>TRADER</span></div><div class="tag">LEARN • ANALYZE • EXECUTE</div></div></div>
+  <div class="pill">ثبت‌نام اولیه رایگان</div>
+</header>
+<section class="hero">
+  <div><div class="kicker">TRADING EDUCATION • REAL SKILLS</div><h1>از یادگیری تا<br><em>معامله‌گری حرفه‌ای</em></h1><p class="sub">در مسیر آموزشی کوانت تریدر، تحلیل، استراتژی، مدیریت ریسک و نظم معاملاتی را اصولی یاد بگیرید؛ با تمرکز بر مهارت واقعی، نه وعده‌های غیرواقعی.</p><div class="features"><span class="feature">آموزش تئوری و عملی</span><span class="feature">مدیریت سرمایه و ریسک</span><span class="feature">روان‌شناسی معامله‌گری</span></div></div>
+  <div class="market" aria-label="نمودار بازار"><div class="candles"><i class="candle" style="--h:35%"></i><i class="candle" style="--h:52%"></i><i class="candle" style="--h:43%"></i><i class="candle" style="--h:67%"></i><i class="candle" style="--h:58%"></i><i class="candle" style="--h:79%"></i><i class="candle" style="--h:70%"></i><i class="candle" style="--h:92%"></i><i class="candle" style="--h:82%"></i><i class="candle" style="--h:100%"></i></div><div class="bull">QT<small>MARKET MINDSET</small></div></div>
+</section>
+<main class="formcard">
+  <div class="formhead"><h2>فرم ثبت‌نام کوانت تریدر</h2><span class="free">100% FREE</span></div>
+  <form id="signup">
+    <div class="section">مشخصات فردی</div>
+    <div class="grid">
+      <div class="field"><label for="name">نام و نام خانوادگی *</label><input id="name" name="name" required maxlength="80" placeholder="نام کامل شما"></div>
+      <div class="field"><label for="age">سن *</label><input id="age" name="age" type="number" min="14" max="100" required placeholder="مثلاً ۲۴"></div>
+      <div class="field full"><label for="contact">آیدی بله یا شماره تماس *</label><input id="contact" name="contact" required maxlength="100" placeholder="راه ارتباطی برای هماهنگی"></div>
+    </div>
+    <div class="section">شناخت سطح و هدف شما</div>
+    <div class="grid">
+      <div class="field full"><label for="experience">میزان آشنایی و تجربه در بازارهای مالی *</label><select id="experience" name="experience" required><option value="">سطح تجربه خود را انتخاب کنید</option><option>کاملاً مبتدی هستم</option><option>آشنایی اولیه دارم، اما تجربه معاملاتی ندارم</option><option>تجربه معامله در حساب دمو دارم</option><option>تجربه معامله در حساب واقعی دارم</option><option>تریدر هستم و سابقه فعالیت مستمر دارم</option></select></div>
+      <div class="field full"><label for="goal">هدف اصلی شما از حضور در کوانت تریدر چیست؟ *</label><select id="goal" name="goal" required><option value="">هدف خود را انتخاب کنید</option><option>یادگیری از صفر و ورود اصولی به بازار</option><option>یادگیری تحلیل و استراتژی معاملاتی</option><option>ارتقای مهارت و رفع نقاط ضعف</option><option>تقویت روان‌شناسی و مدیریت سرمایه</option><option>آمادگی برای فعالیت حرفه‌ای و ارزیابی عضویت در تیم</option></select></div>
+    </div>
+    <div class="hp"><label>این فیلد را خالی بگذارید<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note">اطلاعات ثبت‌شده فقط برای بررسی درخواست و هماهنگی آموزشی استفاده می‌شود. ثبت‌نام به‌معنای تضمین سود یا پذیرش قطعی در تیم نیست.</p>
+    <button class="submit" id="submit" type="submit">ثبت‌نام رایگان <span aria-hidden="true">↗</span></button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="join" id="join"><a id="joinLink" href="#" target="_blank" rel="noopener"><svg class="bale-icon" viewBox="0 0 48 48" aria-label="نشان بله"><path d="M24 3C12.4 3 3 11.6 3 22.2c0 6.2 3.2 11.7 8.3 15.2L9 45l11.1-4.1c1.3.3 2.6.4 3.9.4 11.6 0 21-8.6 21-19.1S35.6 3 24 3Z" fill="#fff"/><path d="m14 23 6.5 6.4L34 16.5" fill="none" stroke="#08a86b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ورود به گروه کوانت تریدر در بله</a></div>
+    <div class="privacy"><b>◆</b> اتصال امن به فرم ثبت‌نام • بدون دریافت رمز عبور</div>
+  </form>
+  <iframe name="submitFrame" id="submitFrame" title="پاسخ ثبت فرم" style="display:none"></iframe>
+</main>
+<footer class="footer"><strong>QUANTUM TRADER</strong><span>TRADE SMARTER. GROW STRONGER.</span><span>LEARN • ANALYZE • EXECUTE</span></footer>
+</div>
+<script>
+/* پس از استقرار Google Apps Script، نشانی Web App را اینجا قرار دهید. */
+const CONFIG = {
+  SCRIPT_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE",
+  BALE_GROUP_URL: "" // لینک گروه بله را بعداً اینجا قرار دهید.
+};
+const form=document.getElementById('signup'), button=document.getElementById('submit'), statusBox=document.getElementById('status');
+const frame=document.getElementById('submitFrame');
+let waiting=false;
+function showStatus(type,msg){statusBox.className='status '+type;statusBox.textContent=msg;}
+window.addEventListener('message',function(event){
+  if(event.data && event.data.quantumTraderResult){
+    waiting=false;button.disabled=false;button.textContent='ثبت‌نام رایگان ↗';
+    if(event.data.quantumTraderResult==='ok'){
+      showStatus('ok','درخواست شما با موفقیت ثبت شد. از همراهی شما با کوانت تریدر سپاسگزاریم.');
+      if(CONFIG.BALE_GROUP_URL){document.getElementById('joinLink').href=CONFIG.BALE_GROUP_URL;document.getElementById('join').style.display='block';}
+      else {document.getElementById('join').style.display='none';}
+      form.reset();
+    }else showStatus('err',event.data.message||'ثبت اطلاعات انجام نشد. لطفاً دوباره تلاش کنید.');
+  }
+});
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!form.reportValidity())return;
+  if(!CONFIG.SCRIPT_URL.startsWith('https://script.google.com/')){showStatus('err','اتصال گوگل هنوز تنظیم نشده است. ابتدا مراحل راهنمای نصب را انجام دهید.');return;}
+  if(waiting)return;
+  waiting=true;button.disabled=true;button.textContent='در حال ثبت اطلاعات…';statusBox.className='status';statusBox.textContent='';
+  const data=new FormData(form);data.append('source','Quantum Trader Registration');
+  const post=document.createElement('form');post.method='POST';post.action=CONFIG.SCRIPT_URL;post.target='submitFrame';post.style.display='none';
+  for(const [key,value] of data.entries()){const input=document.createElement('input');input.type='hidden';input.name=key;input.value=value;post.appendChild(input);}
+  document.body.appendChild(post);post.submit();post.remove();
+  setTimeout(()=>{if(waiting){waiting=false;button.disabled=false;button.textContent='ثبت‌نام رایگان ↗';showStatus('err','پاسخی از سرویس گوگل دریافت نشد. اتصال را بررسی کنید یا دوباره تلاش کنید.');}},20000);
+});
+</script>
+</body></html>
